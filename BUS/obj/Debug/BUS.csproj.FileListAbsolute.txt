@@ -1,0 +1,7 @@
+E:\FashionManagementSystem_PhamTranDangKhoa\bin\Debug\BUS.dll
+E:\FashionManagementSystem_PhamTranDangKhoa\bin\Debug\BUS.pdb
+E:\FashionManagementSystem_PhamTranDangKhoa\BUS\obj\Debug\BUS.csproj.AssemblyReference.cache
+E:\FashionManagementSystem_PhamTranDangKhoa\BUS\obj\Debug\BUS.csproj.CoreCompileInputs.cache
+E:\FashionManagementSystem_PhamTranDangKhoa\BUS\obj\Debug\BUS.csproj.Up2Date
+E:\FashionManagementSystem_PhamTranDangKhoa\BUS\obj\Debug\BUS.dll
+E:\FashionManagementSystem_PhamTranDangKhoa\BUS\obj\Debug\BUS.pdb

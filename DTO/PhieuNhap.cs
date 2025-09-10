@@ -1,0 +1,30 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DTO
+{
+    public class PhieuNhap
+    {
+        public string MaPN { get; set; }
+        public string MaNV { get; set; }
+        public DateTime NgayNhap { get; set; }
+        public decimal TongTien { get; set; }
+        public string GhiChu { get; set; }
+
+        public PhieuNhap(string maPN, string maNV, DateTime ngayNhap, decimal tongTien, string ghiChu)
+        {
+            MaPN = maPN;
+            MaNV = maNV;
+            NgayNhap = ngayNhap;
+            TongTien = tongTien;
+            GhiChu = ghiChu;
+        }
+
+        public PhieuNhap()
+        {
+        }
+    }
+}

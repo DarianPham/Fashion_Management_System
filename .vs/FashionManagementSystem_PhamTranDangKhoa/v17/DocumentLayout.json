@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\FashionManagementSystem_PhamTranDangKhoa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\frm_trangchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\frm_trangchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\2_donhang\\frm_donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\2_donhang\\frm_donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\3_sanpham_tonkho\\frm_nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\3_sanpham_tonkho\\frm_nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\5_khachhang\\frm_doitra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\5_khachhang\\frm_doitra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\4_nhanvien\\frm_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\4_nhanvien\\frm_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\4_nhanvien\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\4_nhanvien\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\3_sanpham_tonkho\\frm_tonkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\3_sanpham_tonkho\\frm_tonkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\3_sanpham_tonkho\\frm_sanpham_tonkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\3_sanpham_tonkho\\frm_sanpham_tonkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\3_sanpham_tonkho\\frm_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\3_sanpham_tonkho\\frm_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\2_donhang\\frmqrcodepay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\2_donhang\\frmqrcodepay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\5_khachhang\\frm_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\5_khachhang\\frm_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\6_thongke_baocao\\frm_thongke_baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\6_thongke_baocao\\frm_thongke_baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|e:\\fashionmanagementsystem_phamtrandangkhoa\\gui\\2_donhang\\frm_donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF0E1922-CDEA-450B-B808-C5BD51F862AB}|GUI\\GUI.csproj|solutionrelative:gui\\2_donhang\\frm_donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Frm_TrangChinh.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\Frm_TrangChinh.cs",
+              "RelativeDocumentMoniker": "GUI\\Frm_TrangChinh.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\Frm_TrangChinh.cs [Design]",
+              "RelativeToolTip": "GUI\\Frm_TrangChinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:06:33.906Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Frm_NhanVien.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\4_NhanVien\\Frm_NhanVien.cs",
+              "RelativeDocumentMoniker": "GUI\\4_NhanVien\\Frm_NhanVien.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\4_NhanVien\\Frm_NhanVien.cs [Design]",
+              "RelativeToolTip": "GUI\\4_NhanVien\\Frm_NhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:00:45.076Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Frm_SanPham_TonKho.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\3_SanPham_TonKho\\Frm_SanPham_TonKho.cs",
+              "RelativeDocumentMoniker": "GUI\\3_SanPham_TonKho\\Frm_SanPham_TonKho.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\3_SanPham_TonKho\\Frm_SanPham_TonKho.cs [Design]",
+              "RelativeToolTip": "GUI\\3_SanPham_TonKho\\Frm_SanPham_TonKho.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:00:41.049Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Frm_TonKho.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\3_SanPham_TonKho\\Frm_TonKho.cs",
+              "RelativeDocumentMoniker": "GUI\\3_SanPham_TonKho\\Frm_TonKho.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\3_SanPham_TonKho\\Frm_TonKho.cs [Design]",
+              "RelativeToolTip": "GUI\\3_SanPham_TonKho\\Frm_TonKho.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:54:00.744Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Frm_taiKhoan.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\4_NhanVien\\Frm_taiKhoan.cs",
+              "RelativeDocumentMoniker": "GUI\\4_NhanVien\\Frm_taiKhoan.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\4_NhanVien\\Frm_taiKhoan.cs [Design]",
+              "RelativeToolTip": "GUI\\4_NhanVien\\Frm_taiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:00:47.051Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Frm_DoiTra.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\5_KhachHang\\Frm_DoiTra.cs",
+              "RelativeDocumentMoniker": "GUI\\5_KhachHang\\Frm_DoiTra.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\5_KhachHang\\Frm_DoiTra.cs [Design]",
+              "RelativeToolTip": "GUI\\5_KhachHang\\Frm_DoiTra.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:01:02.624Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Frm_DonHang.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\2_DonHang\\Frm_DonHang.cs",
+              "RelativeDocumentMoniker": "GUI\\2_DonHang\\Frm_DonHang.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\2_DonHang\\Frm_DonHang.cs [Design]",
+              "RelativeToolTip": "GUI\\2_DonHang\\Frm_DonHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:54:06.651Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Frm_NhaCungCap.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\3_SanPham_TonKho\\Frm_NhaCungCap.cs",
+              "RelativeDocumentMoniker": "GUI\\3_SanPham_TonKho\\Frm_NhaCungCap.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\3_SanPham_TonKho\\Frm_NhaCungCap.cs [Design]",
+              "RelativeToolTip": "GUI\\3_SanPham_TonKho\\Frm_NhaCungCap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:00:35.508Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Frm_SanPham.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\3_SanPham_TonKho\\Frm_SanPham.cs",
+              "RelativeDocumentMoniker": "GUI\\3_SanPham_TonKho\\Frm_SanPham.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\3_SanPham_TonKho\\Frm_SanPham.cs [Design]",
+              "RelativeToolTip": "GUI\\3_SanPham_TonKho\\Frm_SanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:00:32.291Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmQRCodePay.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\2_DonHang\\FrmQRCodePay.cs",
+              "RelativeDocumentMoniker": "GUI\\2_DonHang\\FrmQRCodePay.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\2_DonHang\\FrmQRCodePay.cs [Design]",
+              "RelativeToolTip": "GUI\\2_DonHang\\FrmQRCodePay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:02:20.057Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Frm_KhachHang.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\5_KhachHang\\Frm_KhachHang.cs",
+              "RelativeDocumentMoniker": "GUI\\5_KhachHang\\Frm_KhachHang.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\5_KhachHang\\Frm_KhachHang.cs [Design]",
+              "RelativeToolTip": "GUI\\5_KhachHang\\Frm_KhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:00:59.355Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Frm_thongKe_BaoCao.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\6_ThongKe_BaoCao\\Frm_thongKe_BaoCao.cs",
+              "RelativeDocumentMoniker": "GUI\\6_ThongKe_BaoCao\\Frm_thongKe_BaoCao.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\6_ThongKe_BaoCao\\Frm_thongKe_BaoCao.cs [Design]",
+              "RelativeToolTip": "GUI\\6_ThongKe_BaoCao\\Frm_thongKe_BaoCao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:00:51.647Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Frm_DonHang.cs",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\2_DonHang\\Frm_DonHang.cs",
+              "RelativeDocumentMoniker": "GUI\\2_DonHang\\Frm_DonHang.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\2_DonHang\\Frm_DonHang.cs",
+              "RelativeToolTip": "GUI\\2_DonHang\\Frm_DonHang.cs",
+              "ViewState": "AQIAAIACAAAAAAAAAAAAAJYCAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:54:09.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Frm_Login.cs [Design]",
+              "DocumentMoniker": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\Frm_Login.cs",
+              "RelativeDocumentMoniker": "GUI\\Frm_Login.cs",
+              "ToolTip": "E:\\FashionManagementSystem_PhamTranDangKhoa\\GUI\\Frm_Login.cs [Design]",
+              "RelativeToolTip": "GUI\\Frm_Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:20:49.021Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

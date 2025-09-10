@@ -1,0 +1,7 @@
+E:\FashionManagementSystem_PhamTranDangKhoa\bin\Debug\DAL.dll
+E:\FashionManagementSystem_PhamTranDangKhoa\bin\Debug\DAL.pdb
+E:\FashionManagementSystem_PhamTranDangKhoa\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+E:\FashionManagementSystem_PhamTranDangKhoa\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+E:\FashionManagementSystem_PhamTranDangKhoa\DAL\obj\Debug\DAL.csproj.Up2Date
+E:\FashionManagementSystem_PhamTranDangKhoa\DAL\obj\Debug\DAL.dll
+E:\FashionManagementSystem_PhamTranDangKhoa\DAL\obj\Debug\DAL.pdb

@@ -1,0 +1,7 @@
+E:\FashionManagementSystem_PhamTranDangKhoa\bin\Debug\DTO.dll
+E:\FashionManagementSystem_PhamTranDangKhoa\bin\Debug\DTO.pdb
+E:\FashionManagementSystem_PhamTranDangKhoa\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+E:\FashionManagementSystem_PhamTranDangKhoa\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+E:\FashionManagementSystem_PhamTranDangKhoa\DTO\obj\Debug\DTO.dll
+E:\FashionManagementSystem_PhamTranDangKhoa\DTO\obj\Debug\DTO.pdb
+E:\FashionManagementSystem_PhamTranDangKhoa\DTO\obj\Debug\DTO.csproj.Up2Date
